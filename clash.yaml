@@ -9,7 +9,7 @@ external-controller: 127.0.0.1:9090
 
 hosts:
   'n1.w18ax.ggff.net': 104.21.5.107
-  'n2.w18ax.ggff.net': 104.21.5.107
+  'n2.w18ax.ggff.net': 172.67.133.85
   'childhood-malpractice-winds-groove.trycloudflare.com': 104.21.5.107
 
 dns:
