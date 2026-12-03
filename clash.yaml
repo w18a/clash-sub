@@ -8,9 +8,9 @@ tcp-concurrent: true
 external-controller: 127.0.0.1:9090
 
 hosts:
-  'integrating-fridge-serving-wish.trycloudflare.com': 104.16.230.132
-  'mold-fought-process-creation.trycloudflare.com': 104.16.230.132
-  'childhood-malpractice-winds-groove.trycloudflare.com': 104.16.230.132
+  'n1.w18ax.ggff.net': 172.67.133.85
+  'n2.w18ax.ggff.net': 104.21.5.107
+  'childhood-malpractice-winds-groove.trycloudflare.com': 172.67.133.85
 
 dns:
   enable: true
@@ -23,8 +23,8 @@ dns:
     - '*.local'
     - '+.msftconnecttest.com'
     - '+.msftncsi.com'
-    - 'integrating-fridge-serving-wish.trycloudflare.com'
-    - 'mold-fought-process-creation.trycloudflare.com'
+    - 'n1.w18ax.ggff.net'
+    - 'n2.w18ax.ggff.net'
     - 'childhood-malpractice-winds-groove.trycloudflare.com'
   default-nameserver:
     - 223.5.5.5
@@ -68,35 +68,35 @@ rule-providers:
 proxies:
   - name: Tokyo-Tunnel
     type: vless
-    server: integrating-fridge-serving-wish.trycloudflare.com
+    server: n1.w18ax.ggff.net
     port: 443
     uuid: c2f24874-f9a7-4009-9983-de40767f212c
     network: ws
     tls: true
     udp: false
-    servername: integrating-fridge-serving-wish.trycloudflare.com
+    servername: n1.w18ax.ggff.net
     client-fingerprint: chrome
     skip-cert-verify: false
     ws-opts:
       path: /ws
       headers:
-        Host: integrating-fridge-serving-wish.trycloudflare.com
+        Host: n1.w18ax.ggff.net
 
   - name: Tokyo-2
     type: vless
-    server: mold-fought-process-creation.trycloudflare.com
+    server: n2.w18ax.ggff.net
     port: 443
     uuid: 58581eef-b947-4781-98b2-7b8d81ff9e7a
     network: ws
     tls: true
     udp: false
-    servername: mold-fought-process-creation.trycloudflare.com
+    servername: n2.w18ax.ggff.net
     client-fingerprint: chrome
     skip-cert-verify: false
     ws-opts:
       path: /n2ws
       headers:
-        Host: mold-fought-process-creation.trycloudflare.com
+        Host: n2.w18ax.ggff.net
 
   - name: Ashburn
     type: vless
